@@ -260,8 +260,12 @@ In Kali :
 
 ![image](https://github.com/NANDITHA90/Steganography/assets/85455463/cca3049c-cb84-483d-a51c-21bd844588dc)
 
+![Screenshot 2024-03-14 210127](https://github.com/NANDITHA90/Steganography/assets/85455463/89ae8c81-ce56-40cf-88ed-d7c7e4613329)
+
+![Screenshot 2024-03-14 210326](https://github.com/NANDITHA90/Steganography/assets/85455463/684d5c06-ceba-40b0-8e8c-8abb43783aa8)
 
 
+***
 
 
 
