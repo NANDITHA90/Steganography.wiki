@@ -267,6 +267,36 @@ title('Stego Image Histogram');
 
 ***
 
+# Lab
+
+## Maximum Payload JSTEG can Embed
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/c5179f4e-6a0d-4f96-84bb-5d440afe9b62)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/4c5e3a5f-bdb9-4e17-ab35-e80aa8af0163)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/a70a1d99-9210-48df-8c41-e65184072373)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/6b6d31e4-f34f-43ba-aba3-229247843a1a)
+
+### PSNR
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/50c4cd6c-fdd4-4d47-be26-5497b4d8b76f)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/e6344743-6803-4270-9ac1-ef22ed4eaa65)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/d84380a1-b759-4bf9-9041-bba8105a2d3b)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/6563b24d-41ca-4291-856f-c0be208a24d0)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/cc079f9b-a14a-41b7-95a1-134c8581e4e8)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/11ec2a7c-1e6b-43f2-b2d0-dc1e1ebb5d57)
+
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/3e3f3985-3de2-4c1f-94a0-5169296e1489)
+
+
+***
 
 
 
