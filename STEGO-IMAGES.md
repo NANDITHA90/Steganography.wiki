@@ -295,6 +295,7 @@ title('Stego Image Histogram');
 
 ![image](https://github.com/NANDITHA90/Steganography/assets/85455463/3e3f3985-3de2-4c1f-94a0-5169296e1489)
 
+![image](https://github.com/NANDITHA90/Steganography/assets/85455463/96d2ed7c-b48a-433c-bbf3-1db254e43c98)
 
 ***
 
